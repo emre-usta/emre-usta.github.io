@@ -1,0 +1,216 @@
+{
+  "ui": {
+    "nav": {
+      "projects": { "tr": "projeler", "en": "projects" },
+      "experience": { "tr": "deneyim", "en": "experience" },
+      "skills": { "tr": "beceriler", "en": "skills" },
+      "contact": { "tr": "iletişim", "en": "contact" }
+    },
+    "modeSwitch": {
+      "game": "Game Dev",
+      "backend": "Backend"
+    },
+    "sections": {
+      "projectsTitle": { "tr": "Projeler", "en": "Projects" },
+      "projectsTag": { "tr": "Toplam 5 proje", "en": "5 projects total" },
+      "experienceTitle": { "tr": "Deneyim", "en": "Experience" },
+      "skillsTitle": { "tr": "Beceriler", "en": "Skills" }
+    },
+    "cardBackLabel": { "tr": "kart arka yüzü", "en": "card back" },
+    "liveBadge": { "tr": "YAYINDA", "en": "LIVE" },
+    "contact": {
+      "title": { "tr": "İletişime Geçin", "en": "Get in Touch" },
+      "sub": { "tr": "Oyun geliştirme, backend mimarisi ya da bu ikisinin kesiştiği projeler için benimle iletişime geçebilirsiniz.", "en": "You can reach out for game development, backend architecture, or projects where the two intersect." },
+      "emailBtn": { "tr": "E-posta gönder", "en": "Send email" },
+      "githubBtn": { "tr": "GitHub Profili", "en": "GitHub Profile" },
+      "labels": {
+        "email": { "tr": "e-posta", "en": "email" },
+        "phone": { "tr": "telefon", "en": "phone" },
+        "linkedin": { "tr": "linkedin", "en": "linkedin" },
+        "location": { "tr": "konum", "en": "location" }
+      }
+    },
+    "footer": { "tr": "Tüm hakları saklıdır.", "en": "All rights reserved." }
+  },
+
+  "hero": {
+    "game": {
+      "title": { "tr": "Unity Oyun Geliştirici", "en": "Unity Game Developer" },
+      "body": { "tr": "Unity ve C# ile mobil oyun geliştiriyorum. PixelMatch, Google Play'de 177 ülkede 17.893'ün üzerinde cihaza ulaştı ve 25 günü aşan üretim sürecinde herhangi bir çökme yaşanmadı; oyun mimarisi, içerik paketleme (Addressables) ve Firebase Analytics entegrasyonu bu projede sorumluluğumdaydı. Bunun yanında City Bloxx adlı fizik tabanlı bir kule inşa oyununu ve seçime dayalı bir anlatı oyunu olan Story Game'i geliştiriyorum; ikisinde de oyun mimarisi, durum yönetimi ve veri senkronizasyonu üzerinde çalışıyorum. Doğuş Technology'de gönüllü olarak yer aldığım Game Development Guild bünyesinde de Unity ve C# ile prototipler geliştiriyorum.", "en": "I develop mobile games with Unity and C#. PixelMatch reached over 17,893 devices across 177 countries on Google Play, with zero crashes across more than 25 days in production; I was responsible for the game architecture, content packaging (Addressables), and Firebase Analytics integration on this project. I am also developing City Bloxx, a physics-based tower-building game, and Story Game, a choice-driven narrative title — both involve game architecture, state management, and data synchronization. I additionally build prototypes with Unity and C# as a volunteer member of the Game Development Guild at Doğuş Technology." },
+      "stats": [
+        { "value": "177", "label": { "tr": "ülkede oynanıyor", "en": "countries played in" } },
+        { "value": "17.893", "label": { "tr": "cihaza kurulu", "en": "devices installed" } },
+        { "value": "0", "label": { "tr": "çökme, 25 günde", "en": "crashes in 25 days" } }
+      ]
+    },
+    "backend": {
+      "title": { "tr": "Full-Stack / Backend Geliştirici", "en": "Full-Stack / Backend Developer" },
+      "body": { "tr": ".NET Framework ve MSSQL üzerinde çalışıyorum: performans darboğazlarını ölçüyor, sorguları ve execution plan'ları yeniden düzenliyor, Azure DevOps ile CI/CD süreçlerini otomatikleştiriyorum. Doğuş Technology'de bu kapsamda 25'in üzerinde kritik performans sorununu çözdüm. Daha önce Doğuş Media Group'ta ASP.NET Core ile RESTful servisler geliştirdim, ErtisAuth üzerinden rol tabanlı yetkilendirme kurdum ve React ile yönetim arayüzleri oluşturdum. Gerektiğinde arayüz katmanını Next.js ve React ile kendim geliştiriyorum; bu yaklaşımla bir kütüphane yönetim sistemi (SaaS) ve bir stok/satış takip uygulaması geliştirdim.", "en": "I work with .NET Framework and MSSQL: measuring performance bottlenecks, rewriting queries and execution plans, and automating CI/CD pipelines with Azure DevOps. At Doğuş Technology, this work resolved more than 25 critical performance issues. Previously, at Doğuş Media Group, I built RESTful services with ASP.NET Core, implemented role-based authorization with ErtisAuth, and built admin interfaces with React. When needed, I build the front-end layer myself with Next.js and React — this approach produced a library management SaaS and an inventory/sales tracking application." },
+      "stats": [
+        { "value": "25+", "label": { "tr": "kritik sorun çözüldü", "en": "critical issues resolved" } },
+        { "value": "900→40ms", "label": { "tr": "sorgu süresi", "en": "query time" } },
+        { "value": "Azure DevOps", "label": { "tr": "CI/CD otomasyonu", "en": "CI/CD automation" } }
+      ]
+    },
+    "logo": {
+      "src": "assets/img/pixelmatch-logo.png",
+      "alt": { "tr": "PixelMatch logosu", "en": "PixelMatch logo" }
+    },
+    "serviceCard": {
+      "eyebrow": { "tr": "istek -> yanıt / 40ms", "en": "request -> response / 40ms" },
+      "title": { "tr": "Servis katmanı", "en": "Service layer" },
+      "stack": [
+        { "tr": "Next.js istemci", "en": "Next.js client", "style": "normal" },
+        { "tr": "ASP.NET Core, RBAC", "en": "ASP.NET Core, RBAC", "style": "normal" },
+        { "tr": "EF Core sorgu katmanı", "en": "EF Core query layer", "style": "normal" },
+        { "tr": "MSSQL indeks + plan", "en": "MSSQL index + plan", "style": "highlight" },
+        { "tr": "PostgreSQL", "en": "PostgreSQL", "style": "normal" },
+        { "tr": "Microservices", "en": "Microservices", "style": "normal" },
+        { "tr": "Docker, Azure DevOps", "en": "Docker, Azure DevOps", "style": "dashed" }
+      ],
+      "note": { "tr": "Doğuş Technology Inc., İstanbul — Temmuz 2024 – Mayıs 2025.", "en": "Doğuş Technology Inc., Istanbul — July 2024 – May 2025." }
+    }
+  },
+
+  "projects": {
+    "featured": {
+      "tag": "game",
+      "status": { "tr": "yayında", "en": "live" },
+      "name": "PixelMatch",
+      "description": { "tr": "Pixel-art temalı kart eşleştirme oyunu. Yedi farklı kategori, her biri kendine özgü bir atmosferle tasarlandı: alacakaranlıkta bir unicorn, mum ışığında ramen, galaksi altında bir orman patikası. İçerik Addressables ile paketlenir, kullanıcı davranışı Firebase Analytics ile ölçülür.", "en": "A pixel-art card-matching game. Seven categories, each designed with its own atmosphere: a unicorn at dusk, ramen by candlelight, a forest trail beneath a galaxy. Content is packaged with Addressables and user behavior is measured with Firebase Analytics." },
+      "tags": ["Unity", "C#", "Addressables", "Firebase Analytics", "AdMob"],
+      "statLine": { "tr": "17.893'ün üzerinde cihaz, 177 ülke, 25 günü aşan üretim süresinde sıfır çökme oranı.", "en": "Over 17,893 devices, 177 countries, zero crashes across more than 25 days in production." },
+      "images": {
+        "main": "assets/img/pixelmatch/animals-gallery.jpg",
+        "mainAlt": { "tr": "PixelMatch - Animals kategorisi seviye galerisi", "en": "PixelMatch - Animals category level gallery" },
+        "secondary": "assets/img/pixelmatch/food-play.jpg",
+        "secondaryAlt": { "tr": "PixelMatch - Food kategorisi oynanış ekranı", "en": "PixelMatch - Food category gameplay screen" },
+        "cardBack": "assets/img/pixelmatch/card-backs.jpg",
+        "cardBackAlt": { "tr": "PixelMatch - Şef temalı kart arka yüzleri", "en": "PixelMatch - chef-themed card backs" }
+      },
+      "cardBackNote": { "tr": "Her kategori kendi çerçevesini ve desenini taşır.", "en": "Each category carries its own frame and pattern." },
+      "googlePlay": {
+        "url": "https://play.google.com/store/apps/details?id=com.ReforgedGames.PixelMatch",
+        "label": { "tr": "Google Play'de İncele", "en": "View on Google Play" }
+      }
+    },
+    "secondary": [
+      {
+        "id": "citybloxx",
+        "tag": "game",
+        "status": { "tr": "on-sürüm", "en": "preview" },
+        "name": "City Bloxx",
+        "description": { "tr": "Fizik tabanlı kule inşa oyunu. Vinç sinüs dalgasıyla salınır, blok elinizden çıktığı anda rüzgâr, deprem ve yağmur sistemleri devreye girer. Beş şehir, her birinde 25 seviye.", "en": "A physics-based tower-building game. The crane swings on a sine wave, and wind, earthquake, and rain systems kick in the moment a block is dropped. Five cities, 25 levels each." },
+        "tags": ["Unity", "2D fizik", "ScriptableObjects"],
+        "features": [
+          { "tr": "Singleton mimarisiyle oyun akışı yönetimi (GameManager, AudioManager, ScoreManager, DontDestroyOnLoad).", "en": "Game flow managed with a Singleton architecture (GameManager, AudioManager, ScoreManager, DontDestroyOnLoad)." },
+          { "tr": "PlayerPrefs ile ilerleme kaydı, DifficultyManager ile artan zorluk sistemi.", "en": "Progress saved via PlayerPrefs, with a DifficultyManager driving increasing difficulty." },
+          { "tr": "Ortam efektleri: LineRenderer ile yağmur, kamera sarsıntısı.", "en": "Environmental effects: rain rendered with LineRenderer, camera shake on impact." }
+        ],
+        "placeholder": true
+      },
+      {
+        "id": "storygame",
+        "tag": "game",
+        "status": { "tr": "geliştirme", "en": "in development" },
+        "name": "Story Game",
+        "description": { "tr": "Seçime dayalı anlatı oyunu. Diyalog ağacı veriyle tanımlanır, oyuncunun verdiği her karar Firebase üzerinden senkronlanır; hikâye cihaz değişse de kaldığı yerden devam eder.", "en": "A choice-driven narrative game. The dialog tree is data-driven, and every decision syncs through Firebase — the story picks up where it left off, even on a new device." },
+        "tags": ["Unity", "Firebase", "diyalog sistemi"],
+        "features": [
+          { "tr": "Modüler soru-cevap tabanlı diyalog sistemi; içerik hızlıca genişletilebilir.", "en": "Modular question-and-answer dialog system built for fast content expansion." },
+          { "tr": "Google Mobile Ads SDK ile ödüllü ve geçiş (interstitial) reklamları, oyun içi coin/gem ekonomisi.", "en": "Rewarded and interstitial ads via Google Mobile Ads SDK, plus an in-game coin/gem economy." }
+        ],
+        "dialogMock": [
+          { "tr": "\"Kapıyı açayım mı?\"", "en": "\"Should I open the door?\"", "style": "npc" },
+          { "tr": "Aç. Sonucuna katlanırım.", "en": "Open it. I'll live with it.", "style": "choice" },
+          { "tr": "…üçüncü bir seçenek daha var", "en": "…there's a third option", "style": "hidden" }
+        ],
+        "placeholder": true
+      }
+    ],
+    "compact": [
+      {
+        "id": "library",
+        "tag": "backend",
+        "kicker": { "tr": "tam yığın, saas", "en": "full-stack, saas" },
+        "name": { "tr": "Kütüphane Yönetim Sistemi", "en": "Library Management System" },
+        "description": { "tr": "Çok kiracılı bir kütüphane yönetim paneli: üyelik takibi, ödünç alma akışı, gecikme hesaplaması. ErtisAuth ile rol tabanlı yetkilendirme; Docker ile tek komutla devreye alınabilen kurulum.", "en": "A multi-tenant library management panel: membership tracking, checkout flow, and overdue-fee calculation. Role-based authorization via ErtisAuth, with a Docker setup that deploys in a single command." },
+        "stack": "Next.js, ASP.NET Core, MSSQL, Docker, ErtisAuth"
+      },
+      {
+        "id": "stok",
+        "tag": "backend",
+        "kicker": { "tr": "masaüstü", "en": "desktop" },
+        "name": { "tr": "Stok ve Satış Yönetimi", "en": "Inventory & Sales Management" },
+        "description": { "tr": "Küçük işletme için WPF masaüstü uygulaması: ürün kartları, stok hareketi, satış fişi ve dönem raporu. Entity Framework üzerinden MSSQL'e bağlanır.", "en": "A WPF desktop application for small businesses: product records, stock movement, sales receipts, and period reports. Connects to MSSQL via Entity Framework." },
+        "stack": "C#, WPF, Entity Framework, MSSQL"
+      }
+    ]
+  },
+
+  "experience": [
+    {
+      "period": { "tr": "Tem 2024 — May 2025", "en": "Jul 2024 — May 2025" },
+      "role": { "tr": "Software Developer", "en": "Software Developer" },
+      "org": { "tr": "Doğuş Technology Inc., İstanbul", "en": "Doğuş Technology Inc., Istanbul" },
+      "description": { "tr": ".NET Framework servislerinde performans çalışması, MSSQL tarafında sorgu ve indeks iyileştirmesi, Azure DevOps üzerinde sürekli entegrasyon hattı. Bu süreçte gönüllü olarak Game Development Guild bünyesinde Unity ve C# ile prototipler geliştirdi.", "en": "Performance work on .NET Framework services, query and index optimization on MSSQL, and a continuous integration pipeline on Azure DevOps. Volunteered with the Game Development Guild during this time, building prototypes with Unity and C#." }
+    },
+    {
+      "period": { "tr": "Eyl 2023 — May 2024", "en": "Sep 2023 — May 2024" },
+      "role": { "tr": "Game Developer Intern", "en": "Game Developer Intern" },
+      "org": { "tr": "isTechSoft, Samsun", "en": "isTechSoft, Samsun" },
+      "description": { "tr": "Unity proje mimarisi, modüler arayüz bileşenleri ve SOLID prensiplerine göre yeniden düzenlenen oyun katmanları.", "en": "Unity project architecture, modular UI components, and game layers refactored according to SOLID principles." }
+    },
+    {
+      "period": { "tr": "Tem — Ağu 2023", "en": "Jul — Aug 2023" },
+      "role": { "tr": "Software Developer Intern", "en": "Software Developer Intern" },
+      "org": { "tr": "Doğuş Media Group, İstanbul", "en": "Doğuş Media Group, Istanbul" },
+      "description": { "tr": "ASP.NET Core ile RESTful servisler, ErtisAuth üzerinde rol bazlı yetkilendirme, React ve Ant Design ile yönetim arayüzü, Docker ile paketleme.", "en": "RESTful services with ASP.NET Core, role-based authorization via ErtisAuth, an admin interface with React and Ant Design, and packaging with Docker." }
+    }
+  ],
+
+  "skills": {
+    "categories": [
+      {
+        "title": { "tr": "Oyun tarafı", "en": "Game Development" },
+        "tag": "game",
+        "accent": "gold",
+        "items": ["Unity", "C#", "URP", "Addressables", "ScriptableObjects", "Photon", "AdMob"]
+      },
+      {
+        "title": { "tr": "Desen ve mimari", "en": "Patterns & Architecture" },
+        "tag": "game",
+        "accent": "magenta",
+        "items": ["Singleton", "State Machine", "Object Pooling", "SOLID"]
+      },
+      {
+        "title": { "tr": "Sunucu ve veri", "en": "Server & Data" },
+        "tag": "backend",
+        "accent": "green",
+        "items": ["ASP.NET Core", ".NET", "EF Core", "MSSQL", "PostgreSQL", "Microservices", "Firebase"]
+      },
+      {
+        "title": { "tr": "Arayüz ve kurulum", "en": "Frontend & Tooling" },
+        "tag": "both",
+        "accent": "amber",
+        "items": ["React", "Next.js", "Vue", "TypeScript", "Docker", "Azure DevOps", "Git"]
+      }
+    ],
+    "education": {
+      "degree": { "tr": "Bilgisayar Mühendisliği", "en": "Computer Engineering" },
+      "school": { "tr": "Ondokuz Mayıs Üniversitesi, 2020 — 2024", "en": "Ondokuz Mayıs University, 2020 — 2024" },
+      "gpa": "GPA 3.07 / 4.00"
+    }
+  },
+
+  "contact": {
+    "email": "yunusemreusta.dev@gmail.com",
+    "phone": "+90 507 183 68 74",
+    "phoneHref": "+905071836874",
+    "github": "https://github.com/emre-usta",
+    "githubLabel": "github.com/emre-usta",
+    "linkedin": "https://linkedin.com/in/yunusemreusta",
+    "linkedinLabel": "in/yunusemreusta",
+    "location": { "tr": "Ankara, Türkiye", "en": "Ankara, Turkey" }
+  }
+}

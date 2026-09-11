@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Yunus Emre Usta — Portfolyo</title>
+<meta name="description" content="Yunus Emre Usta — Unity game developer and .NET / backend developer. Projects, experience, and contact." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Press+Start+2P&family=Karla:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="scene">
+  <div class="starfield"></div>
+  <div class="starfield gold"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <div class="wrap">
+
+    <header class="site-header">
+      <div class="brand font-pixel">Yunus Emre Usta</div>
+      <div class="header-controls">
+        <nav class="site-nav font-mono" id="siteNav"></nav>
+        <div class="lang-switch font-mono" id="langSwitch" role="group" aria-label="Language">
+          <button type="button" data-lang="tr">TR</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="mode-switch font-pixel notch-8" id="modeSwitch" role="group" aria-label="Mode">
+          <button type="button" data-identity="game" class="mode-btn"></button>
+          <button type="button" data-identity="backend" class="mode-btn"></button>
+        </div>
+
+        <h1 class="hero-title font-pixel" id="heroTitle"></h1>
+        <p class="hero-body" id="heroBody"></p>
+
+        <div class="hero-stats" id="heroStats"></div>
+      </div>
+
+      <div class="hero-card-slot">
+        <div class="hero-card-bob">
+          <div class="hero-visual">
+
+            <!-- game face: logo card -->
+            <div class="hero-visual-face notch-12 face-front-frame" id="faceGame">
+              <div class="face-surface notch-12 logo-face">
+                <div class="logo-face-dots"></div>
+                <div class="logo-face-frame"></div>
+                <div class="face-col">
+                  <div class="logo-face-badge">
+                    <span class="font-tiny" id="logoBadge"></span>
+                  </div>
+                  <div class="logo-wrap">
+                    <img id="heroLogo" src="" alt="" />
+                  </div>
+                  <div class="back-stats" id="logoStats"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- backend face: service card -->
+            <div class="hero-visual-face notch-12 face-back-frame" id="faceBackend" hidden>
+              <div class="face-surface back-surface notch-12">
+                <div class="back-inset-border"></div>
+                <div class="back-content">
+                  <div class="back-eyebrow" id="backEyebrow"></div>
+                  <div class="back-title font-pixel" id="backTitle"></div>
+                  <div class="back-stats" id="backStats"></div>
+                  <div class="back-stack" id="backStack"></div>
+                  <div class="back-note" id="backNote"></div>
+                </div>
+                <div class="back-badge">
+                  <span class="font-tiny">{}</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects">
+      <div class="section-head">
+        <h2 class="section-title font-pixel" id="projectsTitle"></h2>
+        <span class="section-tag" id="projectsTag"></span>
+      </div>
+
+      <!-- featured: PixelMatch -->
+      <div class="stack-offset" id="featuredWrap">
+        <div class="offset-bg notch-12-no-bl"></div>
+        <article class="featured-card notch-12-no-bl">
+          <div class="featured-card-inner notch-12-no-bl">
+            <div>
+              <div class="pill pill-live"><span class="font-tiny" id="featStatus"></span></div>
+              <h3 class="card-title font-pixel" id="featName"></h3>
+              <p class="card-desc" id="featDesc"></p>
+              <div class="tag-row" id="featTags"></div>
+              <p class="stat-line" id="featStatLine"></p>
+              <a class="play-btn" id="featPlayBtn" href="#" target="_blank" rel="noopener">
+                <span class="play-btn-inner font-pixel"></span>
+              </a>
+            </div>
+            <div class="featured-gallery">
+              <div class="gallery-main">
+                <div class="gallery-main-frame">
+                  <img id="featImgMain" src="" alt="" />
+                </div>
+              </div>
+              <div class="gallery-side">
+                <div class="gallery-side-img">
+                  <div class="gallery-side-img-frame">
+                    <img id="featImgSecondary" src="" alt="" />
+                  </div>
+                </div>
+                <div class="gallery-note">
+                  <div class="gallery-note-label font-mono" id="featCardBackLabel"></div>
+                  <div class="gallery-note-text" id="featCardBackNote"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- secondary: City Bloxx / Story Game -->
+      <div class="secondary-grid">
+
+        <div class="secondary-offset offset-gold" id="bloxxWrap">
+          <div class="offset-bg notch-12-no-tl"></div>
+          <article class="secondary-card gold-frame notch-12-no-tl" id="bloxxCard">
+            <div class="secondary-card-inner notch-12-no-tl">
+              <div class="secondary-visual bloxx-scene">
+                <div class="secondary-visual-dots"></div>
+                <div class="bloxx-buildings" data-depth="10">
+                  <div style="width:46px;height:96px;"></div>
+                  <div style="width:64px;height:148px;"></div>
+                  <div style="width:40px;height:76px;"></div>
+                </div>
+                <div class="bloxx-stack" data-depth="22">
+                  <div class="bloxx-stack-col">
+                    <div class="bloxx-block" style="width:50px;height:24px;background:linear-gradient(oklch(0.88 0.16 90), oklch(0.72 0.14 74));"></div>
+                    <div class="bloxx-block" style="width:68px;height:24px;background:linear-gradient(oklch(0.68 0.17 150), oklch(0.5 0.13 152));"></div>
+                    <div class="bloxx-block" style="width:58px;height:24px;background:linear-gradient(oklch(0.66 0.22 320), oklch(0.48 0.17 318));"></div>
+                    <div class="bloxx-block" style="width:84px;height:24px;background:linear-gradient(oklch(0.6 0.16 40), oklch(0.42 0.12 34));"></div>
+                  </div>
+                </div>
+                <div class="bloxx-crane" data-depth="38">
+                  <div class="mast"></div>
+                  <div class="arm"></div>
+                  <div class="cable"></div>
+                  <div class="hook"></div>
+                </div>
+              </div>
+              <div class="secondary-body" style="border-top-color:var(--gold);">
+                <div class="pill pill-preview"><span class="font-tiny" id="bloxxStatus"></span></div>
+                <h3 class="secondary-title font-pixel" id="bloxxName"></h3>
+                <p class="secondary-desc" id="bloxxDesc"></p>
+                <ul class="feature-list" id="bloxxFeatures"></ul>
+                <div class="tag-row tight" id="bloxxTags"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="secondary-offset offset-magenta" id="storyWrap">
+          <div class="offset-bg notch-12-no-tr"></div>
+          <article class="secondary-card magenta-frame notch-12-no-tr">
+            <div class="secondary-card-inner notch-12-no-tr">
+              <div class="secondary-visual" style="background:linear-gradient(165deg, oklch(0.32 0.12 320), oklch(0.22 0.08 300) 60%, oklch(0.26 0.1 40));">
+                <div class="secondary-visual-dots warm"></div>
+                <div class="story-bubbles" id="storyDialogMock"></div>
+              </div>
+              <div class="secondary-body" style="border-top-color:var(--magenta);">
+                <div class="pill pill-dev"><span class="font-tiny" id="storyStatus"></span></div>
+                <h3 class="secondary-title font-pixel" id="storyName"></h3>
+                <p class="secondary-desc" id="storyDesc"></p>
+                <ul class="feature-list" id="storyFeatures"></ul>
+                <div class="tag-row tight" id="storyTags"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- compact: Kütüphane / Stok -->
+      <div class="compact-grid" id="compactGrid"></div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience">
+      <h2 class="experience-title font-pixel" id="experienceTitle"></h2>
+      <div class="experience-list" id="experienceList"></div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills">
+      <h2 class="skills-title font-pixel" id="skillsTitle"></h2>
+      <div class="skills-grid" id="skillsGrid"></div>
+      <div class="education-row" id="educationRow"></div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact">
+      <div class="contact-offset">
+        <div class="offset-bg notch-12"></div>
+        <div class="contact-card notch-12">
+          <div class="contact-card-inner notch-12">
+            <div class="contact-bg-img">
+              <img src="assets/img/pixelmatch/card-backs.jpg" alt="" />
+            </div>
+            <div class="contact-grid">
+              <div>
+                <h2 class="contact-title font-pixel" id="contactTitle"></h2>
+                <p class="contact-sub" id="contactSub"></p>
+                <div class="contact-actions">
+                  <a class="primary" id="contactEmailBtn" href="#">
+                    <span class="btn-face font-pixel" id="contactEmailLabel"></span>
+                  </a>
+                  <a class="secondary" id="contactGithubBtn" href="#">
+                    <span class="btn-face btn-face-solid font-pixel" id="contactGithubLabel"></span>
+                  </a>
+                </div>
+              </div>
+              <div class="contact-details" id="contactDetails"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span id="footerYear"></span> — Yunus Emre Usta. <span id="footerText"></span>
+    </footer>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
